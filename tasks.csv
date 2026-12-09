@@ -1,0 +1,11 @@
+task_id,title,category,priority,status,estimated_mins,created_date,completed_date
+1,Complete Python Capstone Design,Study,High,Completed,90,2026-12-01,2026-12-01
+2,Morning Cardio and Stretching,Health,Medium,Completed,45,2026-12-02,2026-12-02
+3,Prepare Weekly Team Slides,Work,High,Completed,120,2026-12-02,2026-12-03
+4,Revise Pandas DataFrames,Study,High,Completed,60,2026-12-03,2026-12-04
+5,Pay Electricity and Wi-Fi Bills,Personal,Low,Completed,20,2026-12-04,2026-12-04
+6,Debug File Storage Module,Study,High,Completed,75,2026-12-05,2026-12-05
+7,Client Requirement Meeting,Work,Medium,Completed,50,2026-12-05,2026-12-06
+8,Buy Groceries for Week,Personal,Low,Pending,40,2026-12-06,
+9,Write Capstone Final Report,Study,High,Pending,90,2026-12-07,
+10,Evening Walk 5km,Health,Medium,Pending,45,2026-12-07,
